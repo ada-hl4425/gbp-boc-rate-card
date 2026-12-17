@@ -3,74 +3,63 @@
   "pair": "GBP/CNY",
   "rate_type": "现汇卖出价",
   "best_bank": "ABC",
-  "best_rate": 8.5977,
+  "best_rate": 8.6058,
   "banks": [
     {
       "bank_code": "ABC",
       "bank_name": "中国农业银行",
       "short_name": "农行",
-      "rate": 8.5977,
+      "rate": 8.6058,
       "rate_type": "现汇卖出价",
       "publish_time": "",
       "source_url": "https://ewealth.abchina.com/foreignexchange/listprice/",
       "color": "#007f4e",
       "status": "success",
-      "rate_change": -0.0462,
-      "rate_change_percent": -0.53
-    },
-    {
-      "bank_code": "CCB",
-      "bank_name": "中国建设银行",
-      "short_name": "建行",
-      "rate": 8.599,
-      "rate_type": "现汇卖出价",
-      "publish_time": "",
-      "source_url": "https://www2.ccb.com/chn/forex/exchange-quotations.shtml",
-      "color": "#004098",
-      "status": "success",
-      "rate_change": -0.0445,
-      "rate_change_percent": -0.51
-    },
-    {
-      "bank_code": "CMB",
-      "bank_name": "招商银行",
-      "short_name": "招行",
-      "rate": 8.602,
-      "rate_type": "现汇卖出价",
-      "publish_time": "",
-      "source_url": "https://fx.cmbchina.com/hq/",
-      "color": "#c41230",
-      "status": "success"
+      "rate_change": 0.0081,
+      "rate_change_percent": 0.09
     },
     {
       "bank_code": "ICBC",
       "bank_name": "中国工商银行",
       "short_name": "工行",
-      "rate": 8.6037,
+      "rate": 8.6105,
       "rate_type": "现汇卖出价",
       "publish_time": "",
       "source_url": "https://www.icbc.com.cn/column/1438058341489590354.html",
       "color": "#c4161c",
       "status": "success",
-      "rate_change": -0.0456,
-      "rate_change_percent": -0.53
+      "rate_change": 0.0068,
+      "rate_change_percent": 0.08
     },
     {
       "bank_code": "BOC",
       "bank_name": "中国银行",
       "short_name": "中行",
-      "rate": 8.6082,
+      "rate": 8.611,
       "rate_type": "现汇卖出价",
-      "publish_time": "2026/12/16 19:35:09",
+      "publish_time": "2026/12/17 13:35:13",
       "source_url": "https://www.boc.cn/sourcedb/whpj/",
       "color": "#e60012",
       "status": "success",
-      "rate_change": -0.0435,
-      "rate_change_percent": -0.5
+      "rate_change": 0.0028,
+      "rate_change_percent": 0.03
+    },
+    {
+      "bank_code": "CMB",
+      "bank_name": "招商银行",
+      "short_name": "招行",
+      "rate": 8.6112,
+      "rate_type": "现汇卖出价",
+      "publish_time": "",
+      "source_url": "https://fx.cmbchina.com/hq/",
+      "color": "#c41230",
+      "status": "success",
+      "rate_change": 0.0092,
+      "rate_change_percent": 0.11
     }
   ],
-  "bank_count": 5,
-  "fetched_at_utc": "2026-12-16T11:40:54.684942+00:00",
-  "fetched_at_beijing": "2026-12-16 11:40:54",
+  "bank_count": 4,
+  "fetched_at_utc": "2026-12-17T05:39:08.823729+00:00",
+  "fetched_at_beijing": "2026-12-17 05:39:08",
   "status": "success"
 }
